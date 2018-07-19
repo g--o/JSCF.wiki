@@ -1,8 +1,8 @@
 
 ## API Documentation
 
-For now to get the docs clone/download the repo and go to [release/docs/index.html](https://g--o.github.com/JSCF/docs/)
+Online docs: [https://g--o.github.io/JSCF/release/docs](here)
 
-Later, the docs might be integrated into here.
+Local docs can be cloned downloaded in the repo - go to release/docs/index.html
 
 Good luck!
