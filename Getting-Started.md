@@ -7,3 +7,6 @@ For API reference check the API Documentation page.
 ### Making your first project
 
 (TBD)
+
+### References
+Check out the tests directory for demos
