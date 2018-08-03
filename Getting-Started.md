@@ -53,7 +53,7 @@ Afterwards, it's a good time to load the game resources and prepare (at least) t
 
 Lastly, we're going to start the game engine, and provide a callback function which is the update function. The second parameter determines whether or not the engine will automatically manage the scene (update+render) or will it run in a manual mode, giving full control.
 
-From here we can use Entities and Components and resources to create our interesting scenes. It's best to check the [Scene](https://g--o.github.io/JSCF/release/docs/Scene.html) & [SceneManager](https://g--o.github.io/JSCF/release/docs/SceneManager.html) docs from here on.
+From here we can use Entities and Components and resources to create our interesting scenes. It's best to check the [Scene](https://g--o.github.io/JSCF/release/docs/Scene.html) & [SceneManager](https://g--o.github.io/JSCF/release/docs/SceneManager.html) docs from here on, as well as the tests. Check the [References](#references) section..
 
 ## References
 Check out the tests directory for demos.
