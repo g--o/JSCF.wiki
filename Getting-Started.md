@@ -22,7 +22,7 @@ The most important things to note are:
     ...
     <body onload = "gameStart();">
 ```
-On the document, we include jscf.js itself, and our own scripts. It's a good idea to use config.js for configurations and stuff you don't wanna see regularly, and game.js as the main script.
+On the document, we include jscf.js itself, and our own scripts: config.js for configurations and stuff you don't wanna see regularly, and game.js as the main script.
 Also, note that because the engine doesn't start on it's own, we need to call it and trigger it whenever the document is ready. That's why it's good to have a `gameStart()` function to start the game.
 
 We'll start by creating an engine's Game object:
