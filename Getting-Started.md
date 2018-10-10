@@ -32,7 +32,7 @@ var game = new Game(JSCF_CANVAS_WIDTH, JSCF_CANVAS_HEIGHT, JSC_FPS, JSC_ASSETDIR
 ```
 
 Now we can access it from any script we need to.
-It's good to keep the parameters as consts. You can check out the c'tor docs [here](https://g--o.github.io/JSCF/release/docs/Game.html).
+It's good to keep the parameters as consts. You can check out the c'tor docs [here](https://g--o.github.io/JSCF/release/docs/Core.Game.html).
 
 Let's look at gameStart():
 ```
