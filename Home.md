@@ -1,6 +1,6 @@
 **Welcome to the JSCF wiki!**
 
-Full documentation will soon be up and running!
+[Website](http://g--o.github.io/web-JSCF/)
 
 - API: [API docs page](API-Documentation)
 - Getting Started: [Getting started page](Getting-Started)
