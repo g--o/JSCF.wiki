@@ -57,4 +57,4 @@ From here we can use Entities and Components and resources to create our interes
 
 ## References
 Check out the tests directory for demos.
-You can access them online via https://g--o.github.io/JSCF/tests/[TestDir]/index_check.html
+You can access them online via https://g--o.github.io/web-JSCF/
