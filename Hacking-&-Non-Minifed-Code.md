@@ -1,3 +1,4 @@
+**note:** in this article 'modules' are directories but JSCF is all in global scope! (this allows it to work locally unminifed)
 
 ## Non-minified Code
 To use non minifed code one has to include modules on his own. it's best to use the template folder or the html file of editor as a starting point.
